@@ -1,0 +1,38 @@
+:root {
+    /* Color Palette - Premium Healthcare */
+    --color-primary: #0891b2; /* Cyan 600 */
+    --color-primary-dark: #0e7490; /* Cyan 700 */
+    --color-primary-light: #ecfeff; /* Cyan 50 */
+    
+    --color-secondary: #3b82f6; /* Blue 500 */
+    --color-accent: #f97316; /* Orange 500 */
+    --color-accent-hover: #ea580c; /* Orange 600 */
+    
+    --color-text-main: #0f172a; /* Slate 900 */
+    --color-text-muted: #64748b; /* Slate 500 */
+    --color-text-light: #ffffff;
+    
+    --color-bg-body: #f8fafc; /* Slate 50 */
+    --color-bg-card: #ffffff;
+    --color-bg-glass: rgba(255, 255, 255, 0.8);
+    
+    /* Typography */
+    --font-main: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-heading: 'Outfit', sans-serif;
+    
+    /* Spacing */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 4rem;
+    --spacing-xl: 8rem;
+    
+    /* Shadows & Effects */
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.1);
+    --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1);
+    --shadow-lg: 0 20px 25px -5px rgba(0,0,0,0.1);
+    --radius-sm: 0.5rem;
+    --radius-md: 1rem;
+    --radius-lg: 2rem;
+    --transition-base: all 0.3s ease;
+}
